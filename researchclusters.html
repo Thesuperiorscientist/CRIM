@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Focus Areas – AIU Research Clusters</title>
+  <style>
+    :root {
+        --primary: #3949ab;
+        --primary-dark: #303f9f;
+        --primary-light: #e8eaf6;
+        --accent: #43a047;
+        --text-dark: #333;
+        --text-muted: #666;
+        --text-light: #f8f9fa;
+        --bg-light: #f8f9fa;
+        --bg-white: #ffffff;
+        --border: #e8eaf6;
+        --shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        --shadow-hover: 0 8px 15px rgba(0, 0, 0, 0.08);
+        --radius: 8px;
+        --transition: all 0.3s ease;
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    html, body {
+        height: 100%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        background-color: var(--bg-light);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .wrap {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1rem;
+    }
+
+    /* Header Styles */
+header.hero {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: white;
+    padding: 1.2rem 0;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+header.hero h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.nav {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+.chip {
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    white-space: nowrap;
+}
+
+.chip:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+}
+
+.nav-button {
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 0;
+    margin-left: 1rem;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.nav-button:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+}
+
+.nav-button a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 0.6rem 1.2rem;
+}
+
+    .hero-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    header.hero h2 {
+        font-size: 1.8rem;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    .nav {
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+
+    .chip {
+        padding: 0.6rem 1.2rem;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.15);
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: var(--transition);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .chip:hover {
+        background: rgba(255, 255, 255, 0.25);
+        transform: translateY(-2px);
+    }
+
+    button a.no-style {
+        color: white;
+        text-decoration: none;
+        display: block;
+        padding: 0.6rem 1.2rem;
+    }
+
+    /* Section Styles */
+    .section {
+        background: var(--bg-white);
+        border-radius: var(--radius);
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+    }
+
+    .section:hover {
+        box-shadow: var(--shadow-hover);
+    }
+
+    .section h2 {
+        color: var(--primary);
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
+        font-weight: 600;
+        border-bottom: 2px solid var(--primary-light);
+        padding-bottom: 0.5rem;
+    }
+
+    .lead {
+        font-size: 1.1rem;
+        color: var(--text-muted);
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+    }
+
+    /* Grid & Card Styles */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+    }
+
+    .card {
+        background: var(--bg-white);
+        border-radius: var(--radius);
+        padding: 1.5rem;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        border: 1px solid var(--border);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-hover);
+    }
+
+    .card h3 {
+        color: var(--primary);
+        margin-bottom: 0.75rem;
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+
+    .card p {
+        color: var(--text-muted);
+        flex-grow: 1;
+    }
+
+    /* Accordion Styles */
+    .accordion {
+        display: grid;
+        gap: 1rem;
+    }
+
+    details {
+        background: var(--bg-white);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        border: 1px solid var(--border);
+        transition: var(--transition);
+    }
+
+    details:hover {
+        box-shadow: var(--shadow-hover);
+    }
+
+    summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 1.2rem 1.5rem;
+        font-weight: 600;
+        color: var(--primary);
+        position: relative;
+    }
+
+    summary::-webkit-details-marker {
+        display: none;
+    }
+
+    summary::after {
+        content: '+';
+        position: absolute;
+        right: 1.5rem;
+        transition: var(--transition);
+    }
+
+    details[open] summary::after {
+        content: '-';
+    }
+
+    details[open] summary {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .content {
+        padding: 1.5rem;
+        color: var(--text-muted);
+    }
+
+    .content p {
+        margin-bottom: 1rem;
+    }
+
+    .content strong {
+        color: var(--primary);
+    }
+
+    /* Staff Section */
+    .staff-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .staff-card {
+        background: var(--bg-white);
+        border-radius: var(--radius);
+        padding: 1.5rem;
+        text-align: center;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        border: 1px solid var(--border);
+    }
+
+    .staff-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-hover);
+    }
+
+    .staff-image {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 0 auto 1rem;
+        border: 3px solid var(--primary-light);
+    }
+
+    .staff-name {
+        color: var(--primary);
+        margin-bottom: 0.5rem;
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+
+    .staff-role {
+        color: var(--accent);
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+
+    .staff-bio {
+        color: var(--text-muted);
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+        background: var(--primary);
+        color: white;
+        text-align: center;
+        padding: 2rem 1rem;
+        margin-top: 3rem;
+    }
+
+    .university-logo {
+        height: 60px;
+        margin-bottom: 1rem;
+        filter: brightness(0) invert(1);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .hero-inner {
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .nav {
+            justify-content: center;
+        }
+        
+        .grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .staff-container {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* Anchor offset for fixed header */
+    .anchor {
+        scroll-margin-top: 100px;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+  .org-chart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem 0;
+  }
+  
+  .org-level {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 0.5rem 0;
+    width: 100%;
+  }
+  
+  .org-node {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 12px;
+    padding: 1.2rem;
+    text-align: center;
+    min-width: 180px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+  
+  .org-node:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    background: rgba(255, 255, 255, 0.18);
+  }
+  
+  .top-node {
+    background: rgba(57, 73, 171, 0.25);
+    border: 1px solid rgba(57, 73, 171, 0.5);
+  }
+  
+  .org-node h3 {
+    margin: 0 0 0.5rem 0;
+    color: var(--accent);
+    font-size: 1.1rem;
+  }
+  
+  .org-node p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  
+  .org-connector {
+    width: 2px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.3);
+    margin: 0.5rem 0;
+  }
+  
+  .executives {
+    gap: 3rem;
+  }
+  
+  @media (max-width: 768px) {
+    .org-level {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .org-node {
+      width: 80%;
+    }
+  }
+
+  /* Logo Styles */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    height: 40px;
+    width: auto;
+}
+
+/* Responsive Design Updates */
+@media (max-width: 900px) {
+    .hero-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+    
+    .logo-container {
+        justify-content: center;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .nav {
+        justify-content: center;
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    header.hero h2 {
+        white-space: normal;
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    
+    .chip, .nav-button {
+        width: 100%;
+        text-align: center;
+        margin: 0.25rem 0;
+    }
+    
+    .nav-button {
+        margin-left: 0;
+        margin-top: 0.5rem;
+    }
+    
+    .logo {
+        height: 35px;
+    }
+    
+    header.hero h2 {
+        font-size: 1.3rem;
+    }
+
+    /* Mobile Navigation Toggle */
+.mobile-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 8px;
+    margin-left: auto;
+}
+
+.mobile-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: white;
+    margin: 2px 0;
+    transition: var(--transition);
+    border-radius: 2px;
+}
+
+/* Mobile navigation styles */
+@media (max-width: 900px) {
+    .mobile-toggle {
+        display: flex;
+    }
+    
+    .nav {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(135deg, var(--primary), var(--accent));
+        flex-direction: column;
+        padding: 1rem;
+        gap: 0.5rem;
+        z-index: 99;
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    
+    .nav.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .chip, .nav-button {
+        width: 100%;
+        text-align: center;
+        margin: 0.25rem 0;
+    }
+    
+    .nav-button {
+        margin-top: 0.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-inner {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .logo-container {
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    
+    .mobile-toggle {
+        margin-left: auto;
+    }
+}
+}
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+        <div class="logo-container">
+            <img src="./bgimgs/aiulogo.png" alt="AIU Logo" class="logo">
+            <h2>Research Focus Areas</h2>
+        </div>
+        <div class="mobile-toggle" id="mobileToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+        <nav class="nav">
+            <a class="chip" href="./mainpage.php">Home</a>
+            <a class="chip" href="#overview">Overview</a>
+            <a class="chip" href="#matters">Research That Matters</a>
+            <a class="chip" href="#dedicated">Dedicated Areas</a>
+            <a class="chip" href="#org-structure">Org Structure</a>
+            <button class="nav-button">
+                <a href="researchpage.php">Go to Research Page</a>
+            </button>
+        </nav>
+    </div>
+</header>
+
+  <main class="wrap">
+    <section id="overview" class="section glass shine anchor">
+      <h2>Research Focus Areas</h2>
+      <p class="lead">Overview of key research domains 
+advancing knowledge for impact: AIU Research Cluster 
+At Albukhary International University (AIU), research is more than academic inquiry. It’s a commitment to social transformation, sustainability, and inclusive development. Through its dynamic Research Cluster Framework, AIU fosters interdisciplinary collaboration that aligns with the university’s core mission of achieving the Three Zeros: Zero Poverty, Zero Unemployment, and Zero Carbon Emissions, alongside the promotion of Social Business.  In total there are 11 research clusters as below: </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Education for Sustainable Development (ESD)</h3>
+          <p>Empowering learners to make informed decisions for a sustainable future, this cluster integrates environmental, social, and economic dimensions into education. </p>
+        </div>
+        <div class="card">
+          <h3>Inclusive Education and Lifelong Learning</h3>
+          <p>Focused on equitable access to education across all demographics, this cluster supports lifelong learning as a tool for empowerment and social inclusion.</p>
+        </div>
+        <div class="card">
+          <h3>Innovative Teaching and Learning</h3>
+          <p>This cluster explores pedagogical innovation through STEAM, digital tools, and values-based education. It supports employability, entrepreneurship, and climate-conscious learning environments.</p>
+        </div>
+        <div class="card">
+          <h3>Media and Communication for Social Change</h3>
+          <p>Harnessing media for advocacy and empowerment, this cluster amplifies marginalized voices and promotes awareness on issues like poverty, sustainability, and human rights.</p>
+        </div>
+        <div class="card">
+          <h3>Internet of Things (IoT) and Artificial Intelligence (AI)</h3>
+          <p>Driving smart solutions for agriculture, education, and community development, this cluster explores machine learning, robotics, and natural language processing.</p>
+        </div>
+        <div class="card">
+          <h3>Emerging Technologies</h3>
+          <p>With a focus on blockchain and decentralized systems, this cluster promotes transparency, trust, and innovation in sectors like halal food assurance and digital finance.</p>
+        </div>
+        <div class="card">
+          <h3>Data Science</h3>
+          <p>Empowering communities through data literacy and informed decision-making, this cluster supports digital inclusion and sustainability initiatives.</p>
+        </div>
+        <div class="card">
+          <h3>Cybersecurity</h3>
+          <p>Ensuring safe digital transformation, this cluster addresses cyber threat detection, data privacy, and secure systems—critical for education, social enterprises, and green technologies.</p>
+        </div>
+        <div class="card">
+          <h3>Inclusive Development Cluster</h3>
+          <p>Promoting equitable economic growth, this cluster focuses on youth empowerment, microfinance, and community-driven initiatives.</p>
+        </div>
+        <div class="card">
+          <h3>Environmental Sustainability Cluster</h3>
+          <p>Championing green practices and ecological balance, this cluster supports research in green HRM, climate change, and sustainable product development.</p>
+        </div>
+        <div class="card">
+          <h3>Social Business & Financial Inclusivity Cluster</h3>
+          <p>Combining entrepreneurship with financial access, this cluster explores Islamic social finance, CSR, and digital transformation to uplift underserved communities.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="matters" class="section glass anchor">
+      <h2>Research That Matters</h2>
+      <p>AIU’s research clusters are not just academic silos—they are living ecosystems of innovation, collaboration, and impact. From smart seaweed monitoring systems to gamified learning modules, each project reflects AIU’s dedication to transforming lives through knowledge.</p>
+    </section>
+
+    <section id="dedicated" class="section glass anchor">
+      <h2>Dedicated Areas:</h2>
+
+      <div class="accordion">
+        <details>
+          <summary>Education for Sustainable Development (ESD)</summary>
+          <div class="content">
+            <p>Education for Sustainable Development (ESD) is an approach to teaching and learning that empowers individuals and communities to make informed decisions for a sustainable future. It integrates principles of environmental stewardship, social equity, and economic viability into education, encouraging learners to think critically, act responsibly, and engage actively in solving global and local challenges. ESD promotes lifelong learning and equips people with the knowledge, skills, values, and attitudes needed to contribute to a more just, inclusive, and environmentally conscious society.</p>
+            <p><strong>Core Focus:</strong><br>
+Promotes sustainability in education, integrating environmental, economic, and social dimensions.<br>
+Encourages critical thinking, problem-solving, and community engagement.</p>
+            <p><strong>Alignment:</strong><br>
+Zero Carbon: Educates on climate action and sustainable living.<br>
+Social Business: Fosters innovation for community development.<br>
+Zero Poverty & Unemployment: Builds capacity for sustainable livelihoods.</p>
+            <p><strong>Key Existing Research:</strong><br>
+Matching Grant with UUM: Collaborative research on sustainability education.<br>
+Social Innovation Grant: Projects involving community-based solutions.<br>
+International Collaboration: Partnership with Okayama University, Japan, focusing on global sustainability practices.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Inclusive Education and Lifelong Learning</summary>
+          <div class="content">
+            <p>Inclusive Education and Lifelong Learning is an educational approach that ensures all individuals—regardless of age, ability, background, or circumstance—have equitable access to learning opportunities throughout their lives. It promotes diversity, equity, and participation by removing barriers to education and fostering environments where everyone can thrive. Lifelong learning emphasizes continuous skill development, personal growth, and adaptability, enabling individuals to remain active contributors to society and the workforce. Together, these principles support social inclusion, reduce inequalities, and empower communities toward sustainable development.</p>
+            <p><strong>Core Focus:</strong><br>
+Ensures education access for all, regardless of age, ability, or background.<br>
+Promotes lifelong learning as a tool for empowerment and economic participation.</p>
+            <p><strong>Alignment:</strong><br>
+Zero Unemployment & Poverty: Equips individuals with skills for employment and entrepreneurship.<br>
+Social Business: Encourages inclusive participation in economic activities.<br>
+Zero Carbon: Can integrate environmental education into lifelong learning.</p>
+            <p><strong>Key Existing Research:</strong><br>
+High Impact Community Engagement Grant: Focused on inclusive learning environments and community outreach.</p>
+            <p><strong>Existing Postgraduate research topic:</strong><br>
+Impact of Life Satisfaction on Academic Optimism Among Economically Underprivilege Undergraduate Students in Malaysia Universities: Testing Mediating Influence of Parental Religiosity.<br>
+The ASD Parent Experience in Malaysia: Stress Factors and Perceptions of Support and Understanding<br>
+The Role of International Organization in Supporting Social Business Model in Education<br>
+Impacts of Cybersecurity Incidents on Educational Institution</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Innovative teaching and learning</summary>
+          <div class="content">
+            <p>Innovative teaching and learning refer to the use of new, creative, and effective methods to enhance the educational experience. These approaches aim to improve student engagement, understanding, and outcomes by moving beyond traditional lecture-based instruction.</p>
+            <p><strong>Core Focus</strong><br>
+Pedagogical innovation using digital tools and emerging technologies.<br>
+Interdisciplinary learning through STEAM approaches.<br>
+Ethical and values-driven education that nurtures responsible global citizens.<br>
+Developmentally appropriate methods that support holistic child growth.</p>
+            <p><strong>Alignment with the Three Zeros & Social Business</strong><br>
+Zero Poverty<br>
+Empowering learners with skills for employability and entrepreneurship through STEAM and lifelong learning.<br>
+Zero Unemployment<br>
+Encouraging social business models in education that create jobs (e.g., edupreneurs, community educators).<br>
+Developing digital and soft skills through innovative teaching to prepare students for future workforces.<br>
+Zero Carbon Emissions<br>
+Promoting green technologies and practices in teaching (e.g., paperless classrooms, virtual labs).<br>
+Encouraging research on climate-conscious pedagogy and eco-friendly learning environments.<br>
+Social Business Integration<br>
+Designing education-based social enterprises that provide affordable learning solutions.<br>
+Creating community learning hubs that serve both educational and social development goals.<br>
+Partnering with NGOs and local businesses to co-create learning programs that address social and environmental challenges.</p>
+            <p><strong>Key Existing Research</strong><br>
+Values-based Education<br>
+Matching Grant with UUM <br>
+Social Innovation Grant <br>
+STEAM education<br>
+Publication Grant <br>
+Social Innovation Grant </p>
+            <p><strong>Existing Postgraduate research topic:</strong><br>
+The Implementation of Health Module to Explore Preschool Children's Knowledge, Attitude and Practice (KAP) in Rural Areas<br>
+Teachers’ Perception of Problem-Based Learning in Mathematics Teaching: A Comparative Study in Primary School in Kota Setar<br>
+Exploring the Impact of Leadership Approaches on Students’ Disruptive Behaviour in Rural Primary Schools in Malaysia<br>
+A Framework for Transforming Traditional Games Using Gamification Elements to Enhance Mathematics Motivation Among Rural Primary School Students<br>
+Examining the Relationship Between Pedagogical Approaches and Student Engagement in Entrepreneurship and Innovation University Compulsory Course in Albukhary International University<br>
+The Influence of Instagram Educational Influencers on Digital Learning Engagement: A Quantitative Study Among Secondary School Students in Sik, Kedah<br>
+Assessing Teachers’ Self-Efficiency in Educating Refugee Students: A Study in Classroom in Sungai Petani, Kedah.<br>
+Enhancing Student Engagement through Digital Learning Tools in Secondary Education<br>
+Enhancing Learning Experiences through Augmented Reality (AR) Integration in Rural Classroom Instruction<br>
+The Role of WhatsApp In enhancing collaborative learning among University Students in Nigerian</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Media and Communication for Social Change</summary>
+          <div class="content">
+            <p>Media and Communication for Social Change is a research and practice area that explores how media tools—such as journalism, digital platforms, storytelling, and public campaigns—can be used to promote awareness, influence behaviour, and drive positive social transformation. It emphasizes participatory communication, giving voice to marginalized communities and fostering inclusive dialogue around issues like poverty, inequality, sustainability, and human rights. This approach supports community empowerment and policy advocacy, making it a powerful tool for achieving social business goals and sustainable development.</p>
+            <p><strong>Core Focus:</strong><br>
+Uses media as a tool for advocacy, education, and behavioural change.<br>
+Supports campaigns and narratives that promote equity, sustainability, and empowerment.</p>
+            <p><strong>Alignment:</strong><br>
+Social Business: Promotes awareness and mobilization for social enterprises.<br>
+Zero Poverty & Unemployment: Advocates for marginalized groups and policy change.<br>
+Zero Carbon: Supports environmental campaigns and public education.</p>
+            <p><strong>Existing Postgraduate research topic:</strong><br>
+The impact of Digital Media on Student Engagement and Learning Outcomes in Higher Education: A case Study of Malaysian Universities<br>
+Integrating media literacy to education in Myanmar</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Internet of Things (IoT) and AI</summary>
+          <div class="content">
+            <p>Internet of Things (IoT) refers to a network of interconnected physical devices—such as sensors, appliances, vehicles, and machinery—that collect and exchange data through the internet. These devices are embedded with software and technologies that enable them to monitor, analyze, and respond to real-world conditions in real time. IoT enhances automation, efficiency, and decision-making across various sectors including healthcare, agriculture, manufacturing, and smart cities, making it a key driver of innovation and sustainability in modern society.</p>
+            <p>Artificial Intelligence (AI) is the field of computer science focused on creating systems that can perform tasks typically requiring human intelligence. These tasks include learning, reasoning, problem-solving, understanding language, and recognizing patterns.</p>
+            <p><strong>Focus Areas:</strong><br>
+Smart monitoring systems<br>
+Community-based technology solutions<br>
+Environmental and agricultural applications<br>
+Machine Learning: Systems that learn from data to improve performance.<br>
+Natural Language Processing (NLP): Understanding and generating human language.<br>
+Computer Vision: Interpreting visual information from the world.<br>
+Robotics: AI-driven machines that interact with the physical environment.</p>
+            <p><strong>Alignment:</strong><br>
+Zero Carbon: Promotes eco-friendly tech for sustainable practices.<br>
+Social Business: Empowers local communities through smart farming. AI research can enhance efficiency, decision-making, and innovation for social business.<br>
+Zero Poverty & Unemployment: Creates tech-based job opportunities in rural areas.</p>
+            <p><strong>Key Existing Research:</strong><br>
+Smart Seaweed Monitoring System Using IoT Technologies<br>
+Funded by Social Innovation Grant - Supports sustainable aquaculture and environmental monitoring.</p>
+            <p><strong>Existing Postgraduate research topic:</strong><br>
+Personalized Learning Paths: The Role of AI in tailoring Industry ready graduates<br>
+The Role of Artificial Intelligent in Resolving Industrial Dispute</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Emerging Technologies</summary>
+          <div class="content">
+            <p>Emerging technologies are reshaping industries, and blockchain is one of the most transformative among them. Blockchain is a decentralized and secure digital ledger technology that records transactions across a network of computers in a way that ensures transparency, immutability, and trust. Each block contains a set of transactions, and once added to the chain, it cannot be altered without consensus from the network. Originally developed for cryptocurrencies like Bitcoin, blockchain is now used in various sectors including finance, supply chain, healthcare, and governance to enhance data integrity, reduce fraud, and enable peer-to-peer interactions without intermediaries.</p>
+            <p><strong>Focus Areas:</strong><br>
+Digital trust and transparency<br>
+Food assurance systems<br>
+Decentralized applications</p>
+            <p><strong>Alignment:</strong><br>
+Social Business: Builds trust in halal supply chains.<br>
+Zero Poverty & Unemployment: Opens new markets and tech jobs.<br>
+Zero Carbon: Potential for reducing paper-based systems and waste.</p>
+            <p><strong>Key Existing Research:</strong><br>
+Blockchain System for Halal Food Assurance<br>
+Funded by Social Innovation Grant - Enhances food traceability and supports ethical business models.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Data Science</summary>
+          <div class="content">
+            <p>Data Science is a multidisciplinary field that involves extracting meaningful insights and knowledge from data using techniques from statistics, computer science, and machine learning. It encompasses the entire data lifecycle—from collection and cleaning to analysis, visualization, and interpretation—to support decision-making and solve complex problems. Data science is widely applied in areas such as business intelligence, healthcare, education, and public policy, helping organizations optimize operations, predict trends, and personalize services.</p>
+            <p><strong>Focus Areas:</strong><br>
+Digital literacy<br>
+Data-driven decision making<br>
+Educational empowerment</p>
+            <p><strong>Alignment:</strong><br>
+Zero Unemployment & Poverty: Enhances employability through data skills.<br>
+Social Business: Supports informed community development.<br>
+Zero Carbon: Enables data-driven sustainability initiatives.</p>
+            <p><strong>Key Projects:</strong><br>
+Empowering Secondary School Teachers with Data Science Literacy in Kedah<br>
+Funded by High Impact Community Engagement Grant - Builds capacity in underserved communities.</p>
+            <p><strong>Existing Postgraduate research topic:</strong><br>
+Digital Inclusion and Access: A Case Study of Baling and Sik Districts in Kedah, Malaysia</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Cybersecurity</summary>
+          <div class="content">
+            <p>Cybersecurity is the practice of protecting systems, networks, and data from digital attacks, unauthorized access, and damage. It involves technologies, processes, and policies designed to safeguard information and ensure the integrity, confidentiality, and availability of digital assets. It plays a crucial role in enabling safe digital transformation, supporting economic resilience, and protecting individuals and organizations in an increasingly connected world</p>
+            <p><strong>Core Focus</strong><br>
+The Cybersecurity focuses on:<br>
+Cyber threat detection and prevention<br>
+Data privacy and protection<br>
+Secure systems and networks<br>
+Cybersecurity awareness and education<br>
+Policy and governance in digital security</p>
+            <p><strong>Alignment with the Three Zeros & Social Business</strong><br>
+Zero Poverty<br>
+Digital Inclusion: By securing digital platforms, cybersecurity enables safe access to online education, banking, and services for underserved communities.<br>
+Protection of Social Enterprises: Many social businesses operate online; cybersecurity ensures their sustainability by protecting them from fraud and data breaches.<br>
+Trust in Digital Economy: Secure systems encourage participation in e-commerce and digital entrepreneurship, helping lift communities out of poverty.<br>
+Zero Unemployment<br>
+Job Creation: Cybersecurity is a rapidly growing field with high demand for skilled professionals. Training programs can equip youth and marginalized groups with employable skills.<br>
+Entrepreneurship: Encouraging cybersecurity startups or consultancies as social businesses can generate employment while addressing local security needs.<br>
+Capacity Building: Community-based training in digital safety can empower individuals to become trainers or digital safety advocates.<br>
+Zero Carbon Emissions<br>
+Secure Digital Transformation: Cybersecurity supports the shift to digital platforms (e.g., remote work, e-learning), reducing the need for physical infrastructure and travel.<br>
+Protection of Green Technologies: As smart grids and IoT-based environmental systems grow, cybersecurity ensures their resilience and reliability.<br>
+Paperless and Secure Systems: Promoting secure digital documentation and communication reduces paper use and carbon footprint.<br>
+Cybersecurity & Social Business<br>
+Cybersecurity can be embedded into social business models by:<br>
+Offering affordable cybersecurity services to NGOs, schools, and small enterprises.<br>
+Developing community-based digital safety programs.<br>
+Creating cyber awareness campaigns that empower vulnerable populations to navigate the digital world safely.</p>
+            <p><strong>Existing Postgraduate research topic:</strong><br>
+Impacts of Cybersecurity Incidents on Educational Institution</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Inclusive Development Cluster</summary>
+          <div class="content">
+            <p>Inclusive development is an approach to economic growth that ensures all individuals benefit equitably from development efforts, regardless of their background or circumstances. It emphasizes reducing inequalities by fairly distributing the gains of economic progress across society and actively involving diverse voices in planning and implementation. This participatory model supports the goals of zero unemployment and zero poverty by fostering a more just and balanced society where everyone can thrive.</p>
+            <p><strong>Key Themes:</strong><br>
+Labour economics, microfinance, inclusive hiring, community development, education, and gender equality.</p>
+            <p><strong>Aligned Goals:</strong><br>
+Social Business: Empowers communities through entrepreneurship and inclusive economic models.<br>
+Zero Unemployment: Focuses on skill development, youth enterprise, and job creation.<br>
+Zero Poverty: Addresses inequality through education, financial inclusion, and social protection.</p>
+            <p><strong>Existing Research Examples:</strong><br>
+Empowering Youths through a Community-Driven Initiative Addressing Zero Unemployment in Rural Communities in Kedah — AP Dr Norizan Azizan<br>
+Digital Literacy and Entrepreneurship for Youth Leaders among Sabah's Undocumented Community — Mohamad Mokhlis Ahmad Fuad<br>
+Social Harmony and the Rohingya Community in Sungai Petani — Assoc. Prof. Dr. Mikio Oishi</p>
+            <p><strong>Existing Postgraduate research topic:</strong><br>
+Digital Inclusion and Access: A Case Study of Baling and Sik Districts in Kedah, Malaysia<br>
+An Empirical Analysis of E-HRM Practices and Their Organizational impact on Social Service Providers.<br>
+Net Zero employment opportunities: Investigation into the role of awareness and its antecedents among undergraduates students in Nigeria<br>
+Examining HR Professionals’ Experiences with the Adoption of AI-Based in Human Resource Functions in Tanzania’s Private Sector.<br>
+Assessing Aquaponics Farming as a Strategic Solution for Food Insecurity in Kedah, Malaysia<br>
+Personalized Learning Paths: The Role of AI in tailoring Industry ready graduates<br>
+To what Extend do Large Corporation influence the Political Culture of Democratic Society<br>
+The Challenges of Human Resource Management Practices in the Informal Sector in North Eastern Nigeria<br>
+Customer Satisfaction with Online Food Ordering Services in Alor Setar<br>
+Empowering Refugees and Immigrants through a Centralized Employment and Payment Platform<br>
+The Role of Artificial Intelligent in Resolving Industrial Dispute</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Environment Sustainability cluster</summary>
+          <div class="content">
+            <p>Environmental sustainability is a core pillar of sustainable development, emphasizing the responsible management and conservation of natural resources to meet present needs without compromising future generations. It focuses on maintaining ecological balance, protecting biodiversity, and reducing carbon emissions by shifting from non-renewable to renewable resources. Uncontrolled development can lead to pollution and irreversible environmental damage, making sustainable practices—such as green technology, recycling, and waste minimization—essential. These efforts aim to create closed-loop systems that preserve natural ecosystems while supporting long-term human and environmental well-being. </p>
+            <p><strong>Key Themes:</strong><br>
+Green HRM, green finance, ecological economics, sustainable product development, and climate change.</p>
+            <p><strong>Aligned Goals:</strong><br>
+Zero Carbon: Promotes green technology, renewable energy, and sustainable practices.<br>
+Social Business: Encourages eco-entrepreneurship and community-led environmental solutions.</p>
+            <p><strong>Existing Research Examples:</strong><br>
+Promoting Sustainable Waste Management in KEDA Villages, Pokok Sena<br>
+Project Eco-Passport: Building Sustainable Habits for a Greener Tomorrow<br>
+Zero Waste Lifestyle Leaders Project</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>V.  Social Business & Financial Inclusively Cluster</summary>
+          <div class="content">
+            <p>Social Business & Financial Inclusivity focuses on creating economic models that prioritize social impact over profit, while ensuring that financial services are accessible to all, especially underserved communities. Social business empowers individuals through entrepreneurship and community-driven initiatives, addressing issues like unemployment and poverty. Financial inclusivity supports this by providing access to microfinance, digital financial tools, and Islamic social finance mechanisms such as zakat and waqf. Together, they promote equitable economic participation, sustainable livelihoods, and a more resilient society. </p>
+            <p><strong>Key Themes:</strong><br>
+Islamic social finance, zakat, wakaf, CSR, ESG, transformative marketing, and inclusive business models.</p>
+            <p><strong>Aligned Goals:</strong><br>
+Social Business: Develops models for youth enterprise and community entrepreneurship.<br>
+Zero Unemployment & Poverty: Bridges skill gaps and promotes financial empowerment.<br>
+Zero Carbon: Supports sustainable business practices and green innovation.</p>
+            <p><strong>Potential Research Examples:</strong><br>
+Social Business Incubation Model – Youth Enterprise<br>
+— Operational strategy under SBSS<br>
+Islamic Social Finance and Zakat for Employment<br>
+— Integrated into policy ecosystem and research planning</p>
+            <p><strong>Existing Postgraduate research topic:</strong><br>
+Cultural Alignment and Success of Social Enterprises in Malaysia.<br>
+Harnessing social media for the sustainability of Malaysia Social Enterprises: A study of strategies and impact<br>
+Performance of Social Entrepreneurs in Achieving Social Business Sustainability in Kedah, Malaysia<br>
+Impact of Digital Transformation in Promoting Sustainable Business Practices within Social Enterprises in Malaysia<br>
+Measuring the Readiness of Investors to Participate in Malaysia’s Social Stock Exchange<br>
+Sustainable Social Business Models in Malaysia: A Path to Achieving the 3Zeros<br>
+Assessing the Impact of Free Trade Agreements (FTAs) on Export-Oriented Micro, Small, and Medium Enterprises (MSMEs) in Malaysia and Vietnam.<br>
+Building Leadership Capacity in Social Enterprises: HR’s Role in Developing Purpose-Driven Leaders<br>
+Exploring the Impact of Social Entrepreneurship on Poverty Alleviation in Malaysia’s Socio-Economic Landscape<br>
+Examining the Impact of WhatsApp Business Marketing by Micro and Small Enterprises on Consumer Purchase Intentions in Kedah<br>
+Exploring the Role of Effective Communication on Pedagogical Approaches to Social Business: A Case Study of Albukhary International University<br>
+The Impact of Customer Relationship Approach on Social Media Marketing Performance Among Entrepreneurs in Keda<br>
+The Multi-Faceted Influence on Initial Product Trial: A Cross-Channel Exploration of Marketing, Design, and Social Proof<br>
+Digitalization in Zakat: Enhancing Collection and Distribution Efficiency<br>
+The Role of International Organization in Supporting Social Business Model in Education</p>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- Add this after the Dedicated Areas section -->
+<section id="org-structure" class="section glass anchor">
+  <h2>Organizational Structure</h2>
+  <p class="lead">Our research efforts are coordinated through a structured framework that promotes interdisciplinary collaboration and maximizes impact.</p>
+  
+  <div class="org-chart">
+    <!-- DVCRI Level -->
+    <div class="org-level">
+      <div class="org-node top-node">
+        <h3>DVCRI</h3>
+        <p>Deputy Vice Chancellor<br>Research & Innovation</p>
+      </div>
+    </div>
+    
+    <!-- Connector -->
+    <div class="org-connector"></div>
+    
+    <!-- Director Level -->
+    <div class="org-level">
+      <div class="org-node">
+        <h3>Director CHIN</h3>
+        <p>Prof. Dr. Salizanna Abdul Gippel</p>
+      </div>
+    </div>
+    
+    <!-- Connector -->
+    <div class="org-connector"></div>
+    
+    <!-- Executive Level -->
+    <div class="org-level executives">
+      <div class="org-node">
+        <h3>Executive</h3>
+        <p>Nurifam Rasti</p>
+      </div>
+      <div class="org-node">
+        <h3>Executive</h3>
+        <p>Ania Roelan</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <div class="staff-container">
+    <div class="staff-card">
+      <img src="./staffs/1.jpeg" alt="" class="staff-image">
+      <h3 class="staff-name">Dr.</h3>
+      <p class="staff-role"></p>
+      <p class="staff-bio"></p>
+    </div>
+
+    <div class="staff-card">
+      <img src="./staffs/2.jpeg" alt="" class="staff-image">
+      <h3 class="staff-name">Prof.</h3>
+      <p class="staff-role"></p>
+      <p class="staff-bio"></p>
+    </div>
+
+    <div class="staff-card">
+      <img src="./staffs/3.jpeg" alt="" class="staff-image">
+      <h3 class="staff-name">Dr. </h3>
+      <p class="staff-role"></p>
+      <p class="staff-bio"></p>
+    </div>
+  </div>
+  </main>
+
+  <footer>
+    <center><img src="./aiulogo.png" alt="AIU Logo" class="university-logo" style="height: 90px; margin-bottom: 1rem;"></center>
+    © <span id="year"></span> AIU Research Clusters
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const all = Array.from(document.querySelectorAll('details'));
+    all.forEach(d => {
+      d.addEventListener('toggle', () => {
+        if(d.open){
+          all.filter(x => x !== d && x.open).forEach(x => x.open = false);
+        }
+      });
+    });
+
+
+    // Mobile navigation toggle
+const mobileToggle = document.getElementById('mobileToggle');
+const nav = document.querySelector('.nav');
+
+mobileToggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+    mobileToggle.classList.toggle('active');
+});
+
+// Close mobile nav when clicking on a link
+document.querySelectorAll('.nav a').forEach(link => {
+    link.addEventListener('click', () => {
+        nav.classList.remove('active');
+        mobileToggle.classList.remove('active');
+    });
+});
+  </script>
+</body>
+</html>
